@@ -578,6 +578,73 @@ header.top button.primary{background:#fff;border-color:#fff;color:#1e3a8a}
 </section>
 <!--/DEMO-ONLY-->
 
+<!--TB-FUNNEL-->
+<section class="tbf" id="tbFunnel" aria-label="Full version">
+<style>
+.tbf{max-width:1120px;margin:18px auto 0;padding:0 12px 8px;font-family:inherit;color:#0f1b2d;line-height:1.6;text-align:left}
+.tbf *{box-sizing:border-box}
+.tbf-card{border:1px solid #d9e3ee;border-radius:16px;background:#ffffff;padding:18px 16px;box-shadow:0 8px 22px rgba(15,27,45,.06)}
+.tbf-kicker{display:inline-block;font-size:12px;font-weight:800;color:#0e5b48;background:#e8f7f0;border:1px solid #bfe3d4;border-radius:999px;padding:4px 10px;margin:0 0 10px}
+.tbf h2{font-size:20px;line-height:1.3;margin:0 0 6px;letter-spacing:-.02em;color:#0f1b2d}
+.tbf-sub{font-size:13.5px;color:#475569;margin:0 0 12px}
+.tbf-trust{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0;margin:0 0 14px}
+.tbf-trust li{font-size:12.5px;font-weight:700;color:#0f1b2d;background:#f3f7fb;border:1px solid #dbe5f0;border-radius:10px;padding:8px 10px;min-width:0;word-break:keep-all}
+.tbf-cmp{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:12.5px;table-layout:fixed}
+.tbf-cmp th,.tbf-cmp td{border:1px solid #dbe5f0;padding:8px 8px;text-align:left;vertical-align:top;word-break:keep-all;overflow-wrap:anywhere}
+.tbf-cmp thead th{background:#f3f7fb;font-size:12px}
+.tbf-cmp th:first-child{width:24%}
+.tbf-cmp .win{background:#f1fbf6;font-weight:800;color:#0e5b48}
+.tbf-btns{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.tbf-btns a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:12px;font-size:14.5px;font-weight:900;text-decoration:none;text-align:center;line-height:1.35}
+.tbf-buy{flex:1 1 260px;background:#0e5b48;color:#ffffff !important}
+.tbf-alt{flex:1 1 160px;border:1px solid #c2d0dd;background:#ffffff;color:#0f1b2d !important}
+.tbf-note{font-size:11.5px;color:#64748b;margin:0}
+.tbf-faq{margin:14px 0 0;border-top:1px dashed #d9e3ee;padding-top:12px}
+.tbf-faq h3{font-size:15px;margin:0 0 6px;color:#0f1b2d}
+.tbf-faq details{border:1px solid #dbe5f0;border-radius:10px;padding:10px 12px;margin:6px 0;background:#fbfdff}
+.tbf-faq summary{font-size:13px;font-weight:800;cursor:pointer;color:#0f1b2d}
+.tbf-faq details p{font-size:12.5px;color:#475569;margin:6px 0 0}
+@media(max-width:600px){.tbf-trust{grid-template-columns:1fr}.tbf h2{font-size:18px}.tbf-cmp{font-size:11.5px}.tbf-cmp th,.tbf-cmp td{padding:6px 6px}}
+#tbSticky{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:none;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid #d9e3ee;box-shadow:0 -6px 18px rgba(15,27,45,.12);font-family:inherit;text-align:left}
+#tbSticky.on{display:block}
+#tbSticky .in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:8px}
+#tbSticky .tx{flex:1 1 auto;min-width:0;font-size:12px;line-height:1.35;color:#0f1b2d;font-weight:700;overflow:hidden;text-overflow:ellipsis}
+#tbSticky .tx b{display:block;font-size:13px;color:#0e5b48}
+#tbSticky a.go{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border-radius:10px;background:#0e5b48;color:#ffffff !important;font-size:13.5px;font-weight:900;text-decoration:none;white-space:nowrap}
+#tbSticky button.x{flex:0 0 auto;width:36px;height:44px;border:0;background:transparent;color:#64748b;font-size:18px;cursor:pointer}
+@media print{#tbSticky{display:none !important}}
+</style>
+<div class="tbf-card">
+  <span class="tbf-kicker">Full version — $15 · one-time payment · yours for life</span>
+  <h2>SoloBiz OS — you have tried the demo. Now use it without limits.</h2>
+  <p class="tbf-sub">One HTML file, 100% in your browser. No install, no account, no cloud, no subscription — your data never leaves your device.</p>
+  <ul class="tbf-trust">
+    <li>✓ Instant download after checkout (Polar)</li>
+    <li>✓ One-time payment · lifetime use</li>
+    <li>✓ 100% browser-local · zero upload</li>
+    <li>✓ No install · no sign-up</li>
+  </ul>
+  <table class="tbf-cmp">
+    <thead><tr><th>Compare</th><th>Free demo</th><th class="win">Full version ($15)</th></tr></thead>
+    <tbody>
+      <tr><td>Price</td><td>$0</td><td class="win">$15 one-time</td></tr>
+      <tr><td>Limits</td><td>Demo limits &amp; trial watermark</td><td class="win">All limits removed</td></tr>
+      <tr><td>Delivery</td><td>This page</td><td class="win">Polar checkout — instant download</td></tr>
+      <tr><td>Data</td><td>Stays on your device</td><td class="win">Stays on your device (same)</td></tr>
+      <tr><td>Bundles</td><td>—</td><td class="win">Solo Founder Pack (G1–G5) $39 (save $30) · Creator &amp; Maker Pack (G6–G10) $35 (save $19)</td></tr>
+    </tbody>
+  </table>
+  <div class="tbf-btns">
+    <a class="tbf-buy" href="https://buy.polar.sh/polar_cl_OixjPrakGFpiWRA0CVD5zXxGCjrEWHMfWlyro4C7Nga" target="_blank" rel="noopener">Get the full version — $15 →</a>
+    <a class="tbf-alt" href="https://buy.polar.sh/polar_cl_hwjOWjnWm9XqFWCxZoffIaKJJTDVMaNfP0ITd0QUhzO" target="_blank" rel="noopener">Solo Founder Pack — $39</a>
+    <a class="tbf-alt" href="https://buy.polar.sh/polar_cl_jP7HaB1ShwvK5AHg51olHJEXlbRv0GqgiQFe12wY1bP" target="_blank" rel="noopener">Creator &amp; Maker Pack — $35</a>
+  </div>
+  <p class="tbf-note">Secure checkout and instant download via Polar (Elloo Tools). VAT excluded. Bundles save $30 / $19 versus buying separately.</p>
+  <div class="tbf-faq"><h3>Frequently asked questions</h3><details><summary>How do I get the full version?</summary><p>Checkout is on Polar (Elloo Tools). After payment you get an instant download of the single HTML file plus a short README — open it in any browser and start working.</p></details><details><summary>Do I need to install anything or create an account?</summary><p>No. No install, no sign-up, no login, no cloud. It is one HTML file that runs in your browser.</p></details><details><summary>Where is my data stored?</summary><p>Everything is processed and saved in your own browser (localStorage). Nothing is uploaded to a server, and it works offline.</p></details><details><summary>Can I use it on a laptop, tablet or phone?</summary><p>Yes. Open the file in any modern browser (Chrome, Safari, Edge, Firefox) on desktop, tablet or phone.</p></details><details><summary>What about refunds and support?</summary><p>Payment, receipts and refunds follow Polar&#x27;s policy. For product questions, reply to your Polar receipt or contact Elloo Tools.</p></details></div>
+</div>
+</section>
+<!--/TB-FUNNEL-->
+
 <!--TB-SIBLINGS-->
 <section class="tbsib" id="siblings" aria-label="More free browser tools">
   <style>*{box-sizing:border-box}
@@ -1774,5 +1841,33 @@ function init(){
 init();
 })();
 </script>
+
+<div id="tbSticky" role="complementary" aria-label="Full version">
+  <div class="in">
+    <div class="tx">SoloBiz OS — full version<b>$15 · instant download</b></div>
+    <a class="go" href="https://buy.polar.sh/polar_cl_OixjPrakGFpiWRA0CVD5zXxGCjrEWHMfWlyro4C7Nga" target="_blank" rel="noopener">Get full version →</a>
+    <button class="x" type="button" aria-label="Close">×</button>
+  </div>
+</div>
+<script>
+(function(){
+  try{
+    var bar=document.getElementById('tbSticky'); if(!bar) return;
+    var closed=false;
+    var xb=bar.querySelector('.x'); if(xb) xb.addEventListener('click',function(){closed=true;bar.classList.remove('on');});
+    function vis(el){ if(!el) return false; var r=el.getBoundingClientRect(); return r.top < window.innerHeight && r.bottom > 0; }
+    function upd(){
+      if(closed){return;}
+      var y=window.scrollY||document.documentElement.scrollTop||0;
+      var show=(y>420) && !vis(document.getElementById('tbFunnel'));
+      if(show) bar.classList.add('on'); else bar.classList.remove('on');
+    }
+    window.addEventListener('scroll',upd,{passive:true});
+    window.addEventListener('resize',upd);
+    upd();
+  }catch(e){}
+})();
+</script>
+<!--/TB-STICKY-->
 </body>
 </html>
